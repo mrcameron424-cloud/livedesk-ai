@@ -1,4 +1,4 @@
-# LiveDesk.AI
+# LiveDesk 3.9.0
 
 **Your desktop, alive.** Animated video wallpapers for Windows 10 / 11 (64-bit).
 
@@ -6,7 +6,7 @@ LiveDesk.AI plays any video on loop as your desktop background, behind your icon
 
 ## Download
 
-**[LiveDesk.AI 2.0](https://raw.githubusercontent.com/mrcameron424-cloud/livedesk-ai/main/LiveDesk.AI-2.0.zip)** — unzip anywhere and run `LiveDeskAI.exe`. No installer, no account.
+**[LiveDesk 3.9.0](https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/v3.9.0/LiveDesk-3.9.0-Setup.exe)** - run `LiveDesk-3.9.0-Setup.exe` to install. No account.
 
 > The app is not code-signed yet, so Windows SmartScreen may warn you. Click **More info → Run anyway** if you trust where you got it.
 
