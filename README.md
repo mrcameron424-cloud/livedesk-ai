@@ -4,7 +4,7 @@
 
 ## Download
 
-- **LiveDesktop Free** - [LiveDesktop-5.1.4-Setup.exe](https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/v5.1.4/LiveDesktop-5.1.4-Setup.exe) - free forever, no account needed.
+- **LiveDesktop Free** - [LiveDesktop-5.2.0-Setup.exe](https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/v5.2.0/LiveDesktop-5.2.0-Setup.exe) - free forever, no account needed.
 - **LiveDesktop Pro** - $14.99 one-time from the [Square checkout](https://square.link/u/U66bZyKF). After payment you receive the Pro installer download. No subscription, no license key - it works offline forever.
 
 > Windows may show a SmartScreen notice because the installer is not yet code-signed: choose **More info** -> **Run anyway**, then **Yes** on the admin prompt.
