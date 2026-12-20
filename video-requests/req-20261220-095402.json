@@ -1,1 +1,11 @@
-{"id":"req-20261220-095402","created":"2026-12-20T09:54:02","mode":"exact","prompt":"A living desktop wallpaper background showing a snowy pine forest in bright tropical sunlight, alive with heavy continuous motion: snow driving sideways, branches swaying hard, and a river rushing below. Seamless loop, forward motion only, no text, no words. Ultra-detailed, crisp light rays and rich jewel-tone color.","screens":1,"status":"pending","result_url":"","final_prompt":"","note":""}
+{
+  "id": "req-20261220-095402",
+  "created": "2026-12-20T09:54:02",
+  "mode": "exact",
+  "prompt": "A living desktop wallpaper background showing a snowy pine forest in bright tropical sunlight, alive with heavy continuous motion: snow driving sideways, branches swaying hard, and a river rushing below. Seamless loop, forward motion only, no text, no words. Ultra-detailed, crisp light rays and rich jewel-tone color.",
+  "screens": 1,
+  "status": "done",
+  "result_url": "https://muse.ai/files/1426671040520153/1673580204306575/pvzjsq23nc81ue6rkokr9s1h/req-20261220-095402.mp4",
+  "final_prompt": "A living desktop wallpaper background showing a snowy pine forest in bright tropical sunlight, alive with heavy continuous motion across the whole frame: snow driving sideways in strong wind, pine branches swaying hard, and a river rushing rapidly below with rushing water and white foam, light rays streaming and shifting through the trees, swirling snow particles everywhere. Seamless loop, continuous FORWARD motion only - never reverse, no ping-pong. No text, no words, no logos in the video. Ultra-detailed, photorealistic, crisp light rays and rich jewel-tone color.",
+  "note": ""
+}
