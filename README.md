@@ -1,33 +1,36 @@
-# LiveDesk 3.9.0
+# LiveDesktop
 
-**Your desktop, alive.** Animated video wallpapers for Windows 10 / 11 (64-bit).
-
-LiveDesk.AI plays any video on loop as your desktop background, behind your icons — with a saved library so every wallpaper you add is ready to reuse.
+**Your desktop, alive.** LiveDesktop turns your Windows desktop into a living scene with animated video wallpapers - across one screen or spanned across two.
 
 ## Download
 
-**[LiveDesk 3.9.0](https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/v3.9.0/LiveDesk-3.9.0-Setup.exe)** - run `LiveDesk-3.9.0-Setup.exe` to install. No account.
+- **LiveDesktop Free** - [LiveDesktop-5.1.3-Setup.exe](https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/v5.1.3/LiveDesktop-5.1.3-Setup.exe) - free forever, no account needed.
+- **LiveDesktop Pro** - $14.99 one-time from the [Square checkout](https://square.link/u/U66bZyKF). After payment you receive the Pro installer download. No subscription, no license key - it works offline forever.
 
-> The app is not code-signed yet, so Windows SmartScreen may warn you. Click **More info → Run anyway** if you trust where you got it.
+> Windows may show a SmartScreen notice because the installer is not yet code-signed: choose **More info** -> **Run anyway**, then **Yes** on the admin prompt.
 
-## Features
+## Free vs Pro
 
-- **1 · Add a video** — pick a file or drag & drop; it saves to your library and applies instantly
-- **2 · Your library** — every video you add is saved (`%APPDATA%\LiveDeskAI\Library`), searchable, double-click to re-apply, delete when done
-- **3 · Playback** — pause/resume, mute/unmute (muted by default), remove wallpaper
-- **Start with Windows** — restores your wallpaper at sign-in
-- **Update bar** — checks for new versions on launch and shows an "Update available" bar with a Download button when one is pushed
-- Best formats: MP4 (H.264), WMV, AVI
+| | Free | Pro |
+|---|---|---|
+| Built-in wallpapers | 7 | 15, plus all 3 collections included (30 total) |
+| Apply on one or both screens | Yes | Yes |
+| Add your own videos, favorites, guided tour | Yes | Yes |
+| Editor and Span Studio | - | Yes |
+| Widgets (clock, weather, stats, photo, notes) | - | Yes |
+| Different wallpaper on each screen | - | Yes |
+| Playlists, phone upload, share packs | - | Yes |
+| Wallpaper collections (Holiday / Ocean / Space) | $2.99 each in the app | Included |
 
-## How updates work
+## Wallpaper collections
 
-On launch, LiveDesk.AI fetches [`updates.json`](updates.json) from this repo. If the version there is newer than the installed app, the update bar appears and **Download Update** grabs the new zip. Your library and settings carry over between versions.
+Three collections of 5 videos each - **Holiday**, **Ocean**, and **Space** - appear in the app's left sidebar. Free users buy a collection once and import it; it stays in their library forever. Pro includes all three automatically. Videos can be organized into folders: the collections file themselves, and you can create your own folders and sort any video into them.
 
-To push an update: upload the new `LiveDesk.AI-x.y.z.zip` to this repo and bump `version`, `download_url`, and `notes` in `updates.json`.
+## Updates
 
-## Building from source
+LiveDesktop checks this repository for updates. Free reads `updates-free.json`, Pro reads `updates.json`, and both read `catalog.json` for new wallpapers, notices, and gifts pushed by the developer.
 
-Source is in [`src/`](src/) (C++ / Win32 / Media Foundation). Build with MinGW-w64:
+## Notes
 
-- Windows: `build.bat`
-- Linux cross-compile: `./build.sh`
+- Best with MP4 (H.264) loops of 10-30 seconds; WMV and AVI also work.
+- Your videos, settings, and library live in `%APPDATA%\LiveDeskAI` and carry over between the Free and Pro editions.
