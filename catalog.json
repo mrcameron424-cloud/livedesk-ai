@@ -3,46 +3,222 @@
   "notices": [],
   "content": {
     "free": [
-      {"name": "french-garden-hide-and-seek-loop.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/french-garden-hide-and-seek-loop.mp4", "screens": 1, "gift": false},
-      {"name": "Rainbow Ink Clouds.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Rainbow.Ink.Clouds.mp4", "screens": 1, "gift": false},
-      {"name": "Koi Pond.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Koi.Pond.mp4", "screens": 1, "gift": false},
-      {"name": "Tulip Field.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Tulip.Field.mp4", "screens": 1, "gift": false},
-      {"name": "Glowing Jellyfish.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Glowing.Jellyfish.mp4", "screens": 1, "gift": false},
-      {"name": "Hot Air Balloons.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Hot.Air.Balloons.mp4", "screens": 1, "gift": false}
+      {
+        "name": "french-garden-hide-and-seek-loop.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/french-garden-hide-and-seek-loop.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Rainbow Ink Clouds.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Rainbow.Ink.Clouds.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Koi Pond.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Koi.Pond.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Tulip Field.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Tulip.Field.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Glowing Jellyfish.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Glowing.Jellyfish.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Hot Air Balloons.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Hot.Air.Balloons.mp4",
+        "screens": 1,
+        "gift": false
+      }
     ],
     "pro": [
-      {"name": "Holiday - Fireside Stockings.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Fireside.Stockings.mp4", "screens": 1, "gift": false},
-      {"name": "Holiday - Snowy Village.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Snowy.Village.mp4", "screens": 1, "gift": false},
-      {"name": "Holiday - Twinkling Tree.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Twinkling.Tree.mp4", "screens": 1, "gift": false},
-      {"name": "Holiday - Town Square Tree.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Town.Square.Tree.mp4", "screens": 1, "gift": false},
-      {"name": "Holiday - Cabin Window.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Cabin.Window.mp4", "screens": 1, "gift": false},
-      {"name": "Ocean - Tropical Shore.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Tropical.Shore.mp4", "screens": 1, "gift": false},
-      {"name": "Ocean - Coral Reef Sunrays.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Coral.Reef.Sunrays.mp4", "screens": 1, "gift": false},
-      {"name": "Ocean - Sunset Waves.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Sunset.Waves.mp4", "screens": 1, "gift": false},
-      {"name": "Ocean - Lighthouse Coast.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Lighthouse.Coast.mp4", "screens": 1, "gift": false},
-      {"name": "Ocean - Moonlit Lagoon.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Moonlit.Lagoon.mp4", "screens": 1, "gift": false},
-      {"name": "Space - Earth Orbit.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Earth.Orbit.mp4", "screens": 1, "gift": false},
-      {"name": "Space - Violet Nebula.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Violet.Nebula.mp4", "screens": 1, "gift": false},
-      {"name": "Space - Ringed Planet.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Ringed.Planet.mp4", "screens": 1, "gift": false},
-      {"name": "Space - Milky Way Lake.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Milky.Way.Lake.mp4", "screens": 1, "gift": false},
-      {"name": "Space - Asteroid Drift.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Asteroid.Drift.mp4", "screens": 1, "gift": false},
-      {"name": "Dual Screen Panoramic - Ringed Planet Fleet.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Dual.Screen.Panoramic.-.Ringed.Planet.Fleet.mp4", "screens": 2, "gift": false},
-      {"name": "french-garden-hide-and-seek-loop.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/french-garden-hide-and-seek-loop.mp4", "screens": 1, "gift": false},
-      {"name": "Rainbow Ink Clouds.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Rainbow.Ink.Clouds.mp4", "screens": 1, "gift": false},
-      {"name": "Koi Pond.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Koi.Pond.mp4", "screens": 1, "gift": false},
-      {"name": "Tulip Field.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Tulip.Field.mp4", "screens": 1, "gift": false},
-      {"name": "Glowing Jellyfish.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Glowing.Jellyfish.mp4", "screens": 1, "gift": false},
-      {"name": "Hot Air Balloons.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Hot.Air.Balloons.mp4", "screens": 1, "gift": false},
-      {"name": "Dual Screen Panoramic - Cute Robot City.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Dual.Screen.Panoramic.-.Cute.Robot.City.mp4", "screens": 2, "gift": false},
-      {"name": "Art-Starry Night.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-Starry.Night.mp4", "screens": 2, "gift": false},
-      {"name": "Art-monet-water-lilies-panorama.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-monet-water-lilies-panorama.mp4", "screens": 2, "gift": false},
-      {"name": "Art-generation-great-wave-panorama.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-generation-great-wave-panorama.mp4", "screens": 2, "gift": false}
+      {
+        "name": "Holiday - Fireside Stockings.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Fireside.Stockings.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Holiday - Snowy Village.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Snowy.Village.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Holiday - Twinkling Tree.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Twinkling.Tree.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Holiday - Town Square Tree.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Town.Square.Tree.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Holiday - Cabin Window.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Holiday.-.Cabin.Window.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Ocean - Tropical Shore.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Tropical.Shore.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Ocean - Coral Reef Sunrays.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Coral.Reef.Sunrays.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Ocean - Sunset Waves.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Sunset.Waves.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Ocean - Lighthouse Coast.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Lighthouse.Coast.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Ocean - Moonlit Lagoon.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Ocean.-.Moonlit.Lagoon.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Space - Earth Orbit.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Earth.Orbit.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Space - Violet Nebula.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Violet.Nebula.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Space - Ringed Planet.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Ringed.Planet.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Space - Milky Way Lake.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Milky.Way.Lake.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Space - Asteroid Drift.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Space.-.Asteroid.Drift.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Dual Screen Panoramic - Ringed Planet Fleet.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Dual.Screen.Panoramic.-.Ringed.Planet.Fleet.mp4",
+        "screens": 2,
+        "gift": false
+      },
+      {
+        "name": "french-garden-hide-and-seek-loop.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/french-garden-hide-and-seek-loop.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Rainbow Ink Clouds.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Rainbow.Ink.Clouds.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Koi Pond.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Koi.Pond.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Tulip Field.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Tulip.Field.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Glowing Jellyfish.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Glowing.Jellyfish.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Hot Air Balloons.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Hot.Air.Balloons.mp4",
+        "screens": 1,
+        "gift": false
+      },
+      {
+        "name": "Dual Screen Panoramic - Cute Robot City.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Dual.Screen.Panoramic.-.Cute.Robot.City.mp4",
+        "screens": 2,
+        "gift": false
+      },
+      {
+        "name": "Art-Starry Night.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-Starry.Night.mp4",
+        "screens": 2,
+        "gift": false
+      },
+      {
+        "name": "Art-monet-water-lilies-panorama.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-monet-water-lilies-panorama.mp4",
+        "screens": 2,
+        "gift": false
+      },
+      {
+        "name": "Dual Screen Panoramic - The Great Wave.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Dual.Screen.Panoramic.-.The.Great.Wave.mp4",
+        "screens": 2,
+        "gift": false
+      }
     ]
   },
   "singles": [],
   "flags": {
-    "free": {"editor": false, "span": false, "widgets": false, "perscreen": false, "playlists": false, "phone": false, "packs": false},
-    "pro": {"editor": true, "span": true, "widgets": true, "perscreen": true, "playlists": true, "phone": true, "packs": true}
+    "free": {
+      "editor": false,
+      "span": false,
+      "widgets": false,
+      "perscreen": false,
+      "playlists": false,
+      "phone": false,
+      "packs": false
+    },
+    "pro": {
+      "editor": true,
+      "span": true,
+      "widgets": true,
+      "perscreen": true,
+      "playlists": true,
+      "phone": true,
+      "packs": true
+    }
   },
   "packs": [
     {
