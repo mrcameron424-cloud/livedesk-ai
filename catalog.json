@@ -34,7 +34,9 @@
       {"name": "Glowing Jellyfish.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Glowing.Jellyfish.mp4", "screens": 1, "gift": false},
       {"name": "Hot Air Balloons.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Hot.Air.Balloons.mp4", "screens": 1, "gift": false},
       {"name": "Dual Screen Panoramic - Cute Robot City.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Dual.Screen.Panoramic.-.Cute.Robot.City.mp4", "screens": 2, "gift": false},
-      {"name": "media-generation-starry-night-panorama-0-4786692b-79e4-4e32-80a6-f21563199124.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/media-generation-starry-night-panorama-0-4786692b-79e4-4e32-80a6-f21563199124.mp4", "screens": 2, "gift": false}
+      {"name": "Art-Starry Night.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-Starry.Night.mp4", "screens": 2, "gift": false},
+      {"name": "Art-monet-water-lilies-panorama.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-monet-water-lilies-panorama.mp4", "screens": 2, "gift": false},
+      {"name": "Art-generation-great-wave-panorama.mp4", "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Art-generation-great-wave-panorama.mp4", "screens": 2, "gift": false}
     ]
   },
   "singles": [],
