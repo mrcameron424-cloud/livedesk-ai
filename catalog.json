@@ -38,6 +38,12 @@
         "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Hot.Air.Balloons.mp4",
         "screens": 1,
         "gift": false
+      },
+      {
+        "name": "Tiny Robots - Inside the Computer.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Tiny.Robots.-.Inside.the.Computer.mp4",
+        "screens": 1,
+        "gift": false
       }
     ],
     "pro": [
@@ -195,6 +201,12 @@
         "name": "Dual Screen Panoramic - The Great Wave.mp4",
         "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Dual.Screen.Panoramic.-.The.Great.Wave.mp4",
         "screens": 2,
+        "gift": false
+      },
+      {
+        "name": "Tiny Robots - Inside the Computer.mp4",
+        "url": "https://github.com/mrcameron424-cloud/livedesk-ai/releases/download/content/Tiny.Robots.-.Inside.the.Computer.mp4",
+        "screens": 1,
         "gift": false
       }
     ]
